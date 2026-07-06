@@ -1,0 +1,61 @@
+﻿<h2>Private Chat</h2>
+
+<input id="receiverInput"
+       placeholder="Receiver ConnectionId" />
+
+<input id="userInput"
+       placeholder="Your name" />
+
+<input id="messageInput"
+       placeholder="Message" />
+
+<button id="sendBtn">
+    Send Private
+</button>
+
+<div id="messagesList"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+<script>
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl("/chathub")
+        .build();
+
+    connection.on("ReceivePrivateMessage",
+    (user,message)=>{
+
+        document.getElementById("messagesList")
+            .innerHTML +=
+            `${user}: ${message}
+    <br>`;
+    });
+
+    connection.start().then(()=>{
+
+        document.getElementById("messagesList")
+            .innerHTML +=
+            `<b>My ConnectionId:</b>
+             ${connection.connectionId}
+    <br>
+    <hr>`;
+    });
+
+    document.getElementById("sendBtn")
+    .addEventListener("click",()=>{
+
+        const receiver =
+            document.getElementById("receiverInput").value;
+
+        const user =
+            document.getElementById("userInput").value;
+
+        const message =
+            document.getElementById("messageInput").value;
+
+        connection.invoke(
+            "SendPrivateMessage",
+            receiver,
+            user,
+            message);
+    });
+</script>

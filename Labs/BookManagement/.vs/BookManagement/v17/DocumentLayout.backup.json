@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSW 306\\Labs\\BookManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|d:\\csw 306\\labs\\bookmanagement\\bookmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|solutionrelative:bookmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|d:\\csw 306\\labs\\bookmanagement\\bookmanagement\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|solutionrelative:bookmanagement\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|d:\\csw 306\\labs\\bookmanagement\\bookmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|solutionrelative:bookmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|d:\\csw 306\\labs\\bookmanagement\\bookmanagement\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|solutionrelative:bookmanagement\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|d:\\csw 306\\labs\\bookmanagement\\bookmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|solutionrelative:bookmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|d:\\csw 306\\labs\\bookmanagement\\bookmanagement\\handlers\\minimummembershiphandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|solutionrelative:bookmanagement\\handlers\\minimummembershiphandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|d:\\csw 306\\labs\\bookmanagement\\bookmanagement\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|solutionrelative:bookmanagement\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 20,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "BookManagement\\appsettings.json",
+              "ToolTip": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\appsettings.json",
+              "RelativeToolTip": "BookManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-01T12:32:55.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BookManagement\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "BookManagement\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:19:59.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\Program.cs",
+              "RelativeDocumentMoniker": "BookManagement\\Program.cs",
+              "ToolTip": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\Program.cs",
+              "RelativeToolTip": "BookManagement\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:04:58.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "BookManagement\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "BookManagement\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwDoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:19:29.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "BookManagement\\Controllers\\BooksController.cs",
+              "ToolTip": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "BookManagement\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswDMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:18:41.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MinimumMembershipHandler.cs",
+              "DocumentMoniker": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\Handlers\\MinimumMembershipHandler.cs",
+              "RelativeDocumentMoniker": "BookManagement\\Handlers\\MinimumMembershipHandler.cs",
+              "ToolTip": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\Handlers\\MinimumMembershipHandler.cs",
+              "RelativeToolTip": "BookManagement\\Handlers\\MinimumMembershipHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:19:57.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "BookManagement\\DTOs\\LoginRequest.cs",
+              "ToolTip": "D:\\CSW 306\\Labs\\BookManagement\\BookManagement\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "BookManagement\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:19:53.289Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

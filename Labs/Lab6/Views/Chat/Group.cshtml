@@ -1,0 +1,95 @@
+﻿@{
+	ViewData["Title"] = "RealTime Chat";
+}
+
+<h2>Group Chat</h2>
+
+<input id="roomInput" placeholder="Room Name" />
+
+<button id="joinBtn">Join Room</button>
+<button id="leaveBtn">Leave Room</button>
+
+<hr />
+
+<input id="userInput" placeholder="Your name" />
+<input id="messageInput" placeholder="Message" />
+
+<button id="sendBtn">Send To Room</button>
+
+<div id="messagesList"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+
+<script>
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl("/chathub")
+        .build();
+
+    connection.on("ReceiveGroupMessage",
+    (user,message)=>{
+
+        const msg = `${user}: ${message}`;
+
+        document.getElementById("messagesList")
+            .innerHTML += msg + "<br>";
+    });
+
+    connection.on("UserJoined",
+    (connectionId)=>{
+
+        document.getElementById("messagesList")
+            .innerHTML +=
+            `<span style="color:green">
+                User Joined
+            </span><br>`;
+    });
+
+    connection.on("UserLeft",
+    (connectionId)=>{
+
+        document.getElementById("messagesList")
+            .innerHTML +=
+            `<span style="color:red">
+                User Left
+            </span><br>`;
+    });
+
+    connection.start();
+
+    document.getElementById("joinBtn")
+    .addEventListener("click",()=>{
+
+        const room =
+            document.getElementById("roomInput").value;
+
+        connection.invoke("JoinRoom", room);
+    });
+
+    document.getElementById("leaveBtn")
+    .addEventListener("click",()=>{
+
+        const room =
+            document.getElementById("roomInput").value;
+
+        connection.invoke("LeaveRoom", room);
+    });
+
+    document.getElementById("sendBtn")
+    .addEventListener("click",()=>{
+
+        const room =
+            document.getElementById("roomInput").value;
+
+        const user =
+            document.getElementById("userInput").value;
+
+        const message =
+            document.getElementById("messageInput").value;
+
+        connection.invoke(
+            "SendGroupMessage",
+            room,
+            user,
+            message);
+    });
+</script>

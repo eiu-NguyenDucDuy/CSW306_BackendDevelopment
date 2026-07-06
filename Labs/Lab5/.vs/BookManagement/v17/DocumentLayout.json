@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSW 306\\Labs\\Lab5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|d:\\csw 306\\labs\\lab5\\bookmanagement\\bookmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|solutionrelative:bookmanagement\\bookmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|d:\\csw 306\\labs\\lab5\\bookmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99F94E4A-A967-4F08-B6D5-B625D41CB79B}|BookManagement\\BookManagement.csproj|solutionrelative:bookmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 20,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookManagement",
+              "DocumentMoniker": "D:\\CSW 306\\Labs\\Lab5\\BookManagement\\BookManagement.csproj",
+              "RelativeDocumentMoniker": "BookManagement\\BookManagement.csproj",
+              "ToolTip": "D:\\CSW 306\\Labs\\Lab5\\BookManagement\\BookManagement.csproj",
+              "RelativeToolTip": "BookManagement\\BookManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-12T07:50:25.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CSW 306\\Labs\\Lab5\\BookManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "BookManagement\\appsettings.json",
+              "ToolTip": "D:\\CSW 306\\Labs\\Lab5\\BookManagement\\appsettings.json",
+              "RelativeToolTip": "BookManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-12T07:33:30.312Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

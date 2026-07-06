@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSW 306\\Labs\\Lab4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CSW 306\\Labs\\Lab4\\Lab3\\NguyenDucDuy_2131200069_Lab3\\Controllers\\BooksController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab3\\NguyenDucDuy_2131200069_Lab3\\Controllers\\BooksController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CSW 306\\Labs\\Lab4\\Lab3\\NguyenDucDuy_2131200069_Lab3\\Models\\Book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab3\\NguyenDucDuy_2131200069_Lab3\\Models\\Book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 20,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\CSW 306\\Labs\\Lab4\\Lab3\\NguyenDucDuy_2131200069_Lab3\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Lab3\\NguyenDucDuy_2131200069_Lab3\\Models\\Book.cs",
+              "ToolTip": "D:\\CSW 306\\Labs\\Lab4\\Lab3\\NguyenDucDuy_2131200069_Lab3\\Models\\Book.cs",
+              "RelativeToolTip": "Lab3\\NguyenDucDuy_2131200069_Lab3\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T02:55:26.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "D:\\CSW 306\\Labs\\Lab4\\Lab3\\NguyenDucDuy_2131200069_Lab3\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Lab3\\NguyenDucDuy_2131200069_Lab3\\Controllers\\BooksController.cs",
+              "ToolTip": "D:\\CSW 306\\Labs\\Lab4\\Lab3\\NguyenDucDuy_2131200069_Lab3\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Lab3\\NguyenDucDuy_2131200069_Lab3\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T02:45:50.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

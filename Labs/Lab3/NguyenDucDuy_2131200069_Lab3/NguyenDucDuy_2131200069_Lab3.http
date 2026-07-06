@@ -1,0 +1,6 @@
+@NguyenDucDuy_2131200069_Lab3_HostAddress = http://localhost:5162
+
+GET {{NguyenDucDuy_2131200069_Lab3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
